@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Ruben Scene.unity
+    guid: fa8e15a94b3ecf147a198a4ba8144678
+  - enabled: 1
+    path: Assets/Scenes/IngmarJiggleScene.unity
+    guid: 8e629e82882e2a449b25ce186688474c
+  - enabled: 0
     path: Assets/OutdoorsScene.unity
     guid: 8124e5870f4fd4c779e7a5f994e84ad1
   m_configObjects:
